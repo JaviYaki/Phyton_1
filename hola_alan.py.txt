@@ -1,0 +1,4 @@
+print("hola Mundo")
+nombre = input("Ingrese tu nombre: ")
+
+print("Hola tu también ",nombre)
